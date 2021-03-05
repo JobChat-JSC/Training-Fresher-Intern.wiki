@@ -1,4 +1,4 @@
-### Entries: 1 day.
+### Entries: 5 days.
 ### Lesson: 
 Android Advance:
    - Broadcast receiver, Services and notification
