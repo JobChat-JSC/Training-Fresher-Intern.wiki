@@ -1,4 +1,4 @@
-### Entries: 2 day.
+### Entries: 2 days.
 ### Lesson: 
 Kotlin Basic:
    - Variables 
